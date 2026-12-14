@@ -42,7 +42,6 @@ I work on three fronts that talk to each other:
 | **Looking for** | Technology internship (DevOps, Cloud, Data Engineering) |
 | **Studying** | Systems for the Internet, IFB Brasília (1st semester) |
 | **Preparing** | Oracle Cloud Infrastructure Foundations Associate |
-| **Building** | Data pipelines and APIs with Python, SQL and Django |
 | **Exploring** | Cloud, Linux administration, Data Engineering and Generative AI |
 
 <br>
@@ -147,7 +146,7 @@ Systems for the Internet (undergraduate degree) - 1st semester
 
 <div align="center">
 
-I am looking for a Technology internship in DevOps, Cloud or Data Engineering. If you have an opening or just want to talk about technology, get in touch.
+I am looking for a Technology internship. If you have an opening or just want to talk about technology, get in touch.
 
 Email: **grnascimento04@gmail.com**
 
@@ -217,7 +216,6 @@ Trabalho em três frentes que conversam entre si:
 | **Procurando** | Estágio em Tecnologia (DevOps, Cloud, Engenharia de Dados) |
 | **Cursando** | Sistemas para Internet, IFB Brasília (1º semestre) |
 | **Me preparando para** | Oracle Cloud Infrastructure Foundations Associate |
-| **Construindo** | Pipelines de dados e APIs com Python, SQL e Django |
 | **Explorando** | Cloud, administração Linux, Engenharia de Dados e IA Generativa |
 
 <br>
@@ -322,7 +320,7 @@ Sistemas para Internet (graduação) - 1º semestre
 
 <div align="center">
 
-Estou em busca de estágio em Tecnologia, nas áreas de DevOps, Cloud ou Engenharia de Dados. Se você tem uma vaga ou quer trocar ideia sobre tecnologia, me chama.
+Estou em busca de estágio em Tecnologia. Se você tem uma vaga ou quer trocar ideia sobre tecnologia, me chama.
 
 E-mail: **grnascimento04@gmail.com**
 
